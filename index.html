@@ -15,7 +15,6 @@
     <nav class="nav-container">
         <a href="#home" class="logo">Enas Al-Jadaa</a>
 
-        <!-- Hamburger button (only visible on mobile) -->
         <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -38,19 +37,19 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-content">
-                <p class="hero-eyebrow">SECURITY-FIRST. AUTOMATION-ALWAYS.</p>
+                <p class="hero-eyebrow">CYBERSECURITY · SOC & AI AUTOMATION</p>
                 <h1 class="hero-title">
                     Turning Curiosity into
                     <span class="highlight">Secure Systems.</span>
                 </h1>
                 <p class="hero-subtitle">
-                    Information Security professional focused on Cybersecurity, SOC Analysis,
-                    and AI-Powered Automation. Building intelligent, secure workflows with
-                    Wireshark, Nmap, Kali Linux, and Google Gemini AI.
+                    Information and network security practitioner focused on SOC analysis, 
+                    vulnerability assessment, and practical AI workflow automation—building 
+                    resilient systems and smarter operations.
                 </p>
                 <div class="hero-actions">
                     <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="assets/Enas AL-jadaa-CV.pdf" download class="btn btn-outline" target="_blank">Download CV</a>
+                    <a href="assets/CV-Enas-3.pdf" download class="btn btn-outline" target="_blank">Download CV</a>
                 </div>
                 <div class="hero-socials">
                     <a href="https://github.com/enas2004jadaa" target="_blank">GitHub</a>
@@ -69,16 +68,14 @@
             </div>
             <div class="about-text">
                 <p>
-                    I'm an Information Security and Networks professional with hands-on
-                    experience in network security, traffic analysis, vulnerability scanning,
-                    penetration testing (web &amp; mobile), and attack simulation — combined
-                    with practical experience building AI-powered workflow automation.
+                    I'm an Information Security and Networks professional with hands-on experience in network traffic analysis,
+                     vulnerability assessment, web and mobile penetration testing, and system hardening—paired with practical 
+                     experience building AI-powered workflow automations and assistants.
                 </p>
                 <p>
-                    I work with tools like <strong>Wireshark, Nmap, Kali Linux, Metasploit,
-                    Splunk, n8n, and Google Gemini AI</strong>, including API integrations and
-                    Telegram bot development. My focus is on building intelligent, secure
-                    systems that improve both operational efficiency and security posture.
+                    Whether I'm investigating suspicious activity, testing application security, or automating repetitive tasks with LLMs,
+                     RAG pipelines, and APIs, I care about clarity, reliability, and practical security. My goal is to help teams detect risks 
+                     earlier and work faster without sacrificing control.
                 </p>
                 <p class="about-langs">
                     <strong>Languages:</strong> Arabic (Native) · English (Professional)
@@ -98,35 +95,29 @@
             <div class="skill-category">
                 <h3>Cybersecurity</h3>
                 <ul>
-                    <li>Network Security</li>
-                    <li>Threat Analysis</li>
-                    <li>SOC Fundamentals</li>
-                    <li>Incident Response</li>
+                    <li>Network &amp; Web Application Security</li>
+                    <li>SOC Fundamentals &amp; Threat Analysis</li>
+                    <li>Incident Response &amp; DFIR</li>
                     <li>Penetration Testing (Web &amp; Mobile)</li>
-                    <li>Vulnerability Assessment</li>
-                    <li>DFIR</li>
-                    <li>SIEM (Splunk)</li>
-                    <li>Linux</li>
+                    <li>Linux Administration &amp; Networking (TCP/IP, Subnetting)</li>
                 </ul>
             </div>
             <div class="skill-category">
                 <h3>AI &amp; Automation</h3>
                 <ul>
                     <li>AI Automation</li>
+                    <li>RAG &amp; LLM Pipelines</li>
                     <li>Prompt Engineering</li>
-                    <li>Google Gemini AI</li>
-                    <li>API Integration</li>
-                    <li>Workflow Automation</li>
+                    <li>API &amp; Bot Integrations</li>
                 </ul>
             </div>
             <div class="skill-category">
                 <h3>Web &amp; Programming</h3>
                 <ul>
+                    <li>Python &amp; Bash Scripting</li>
                     <li>Java</li>
-                    <li>HTML &amp; CSS</li>
-                    <li>JavaScript</li>
-                    <li>PHP</li>
-                    <li>Git &amp; GitHub</li>
+                    <li>HTML, CSS &amp; JavaScript</li>
+                    <li>PHP &amp; SQL</li>
                 </ul>
             </div>
         </div>
@@ -136,28 +127,25 @@
             <div class="skill-category">
                 <h3>Security Tools</h3>
                 <ul>
-                    <li>Wireshark</li>
-                    <li>Nmap</li>
-                    <li>Kali Linux</li>
-                    <li>Metasploit</li>
+                    <li>Wireshark &amp; Nmap</li>
+                    <li>Burp Suite &amp; Metasploit</li>
                     <li>Splunk</li>
-                    <li>DVWA</li>
+                    <li>Kali Linux &amp; Debian</li>
                 </ul>
             </div>
             <div class="skill-category">
                 <h3>Automation Tools</h3>
                 <ul>
                     <li>n8n</li>
-                    <li>Google Gemini AI</li>
-                    <li>Telegram Bot API</li>
+                    <li>Google Gemini AI &amp; OpenAI APIs</li>
+                    <li>Pinecone &amp; Telegram Bot API</li>
                 </ul>
             </div>
             <div class="skill-category">
                 <h3>Development Tools</h3>
                 <ul>
                     <li>Git &amp; GitHub</li>
-                    <li>VS Code</li>
-                    <li>Linux Terminal</li>
+                    <li>VS Code &amp; Linux CLI</li>
                 </ul>
             </div>
         </div>
@@ -177,15 +165,30 @@
                 <div id="projects-tab" class="tab-panel active">
     <div class="projects-grid">
 
-        <!-- Graduation Project -->
+        <article class="project-card">
+            <div class="project-tag">Web Security · Vulnerability Sandbox</div>
+            <h3>Interactive Security Sandbox (42 Amman Team Final Project)</h3>
+            <p>
+                Interactive web application demonstrating real-world flaws—including ReDoS,
+                 Race Condition (double withdrawal), and Mass Assignment—complete with 
+                 vulnerable vs. patched code views and theme switching.
+            </p>
+            <ul class="project-tech">
+                <li>Web Security</li>
+                <li>JavaScript</li>
+                <li>HTML / CSS</li>
+                <li>Vulnerability Analysis</li>
+            </ul>
+            <a href="https://github.com/sebaemran/final_project_42Amman" target="_blank" class="project-link">View on GitHub →</a>
+        </article>
+
         <article class="project-card">
             <div class="project-tag">Full-Stack · Graduation Project</div>
             <h3>Tour Sharing Platform</h3>
             <p>
-                Full-stack web application for creating, discovering, and sharing tours,
-                with destination search, image uploads, comments, and ratings. Implemented
-                authentication, authorization, and role-based access control (RBAC) to
-                manage access to features and user content.
+                Web platform for creating, searching, and sharing tours with image uploads, comments,
+                 and ratings. Implemented authentication, authorization, and role-based access control
+                  (RBAC) to protect user actions and content.
             </p>
             <ul class="project-tech">
                 <li>React</li>
@@ -197,34 +200,32 @@
             <a href="https://github.com/enas2004jadaa/tour-sharing-platform" target="_blank" class="project-link">View on GitHub →</a>
         </article>
 
-        <!-- AI-RAG Knowledge Assistant -->
-        <article class="project-card">
+         <article class="project-card">
             <div class="project-tag">AI · RAG · Automation</div>
             <h3>AI-RAG Knowledge Assistant</h3>
             <p>
-                Automated RAG workflow that monitors Google Drive documents, generates
-                embeddings, and securely indexes content in a Pinecone vector database.
-                Integrated semantic retrieval and an AI chat interface to answer
-                natural-language queries, with secure conversation memory.
+                Automated retrieval-augmented generation workflow that tracks Google Drive documents,
+                 generates vector embeddings in Pinecone, and answers natural-language questions with 
+                 conversation memory.
             </p>
             <ul class="project-tech">
                 <li>n8n</li>
-                <li>OpenAI</li>
+                <li>OpenAI / LLMs</li>
                 <li>Pinecone</li>
                 <li>Google Drive API</li>
             </ul>
-            <a href="https://github.com/enas2004jadaa/AI-RAG-Knowledge-Assistant" target="_blank" class="project-link">View on GitHub →</a>
+            <div class="project-links-group">
+                <a href="https://github.com/enas2004jadaa/AI-RAG-Knowledge-Assistant" target="_blank" class="project-link">View on GitHub →</a>
+            </div>
         </article>
 
-        <!-- Secure Multi-Client Chat -->
+
         <article class="project-card">
             <div class="project-tag">Java · Networking · Security</div>
             <h3>Secure Multi-Client Chat Application</h3>
             <p>
-                Client-server chat application supporting real-time communication between
-                multiple clients using TCP sockets and multithreading. Implemented SHA-256
-                hashing for message-integrity checks, plus timestamped conversation backups
-                and client/server logging.
+                Multi-client TCP chat system using multithreading, SHA-256 message-integrity checks,
+                 timestamped chat backups, and client/server logging.
             </p>
             <ul class="project-tech">
                 <li>Java</li>
@@ -235,7 +236,6 @@
             <a href="https://github.com/enas2004jadaa/Java-Secure-Multi-Client-Chat" target="_blank" class="project-link">View on GitHub →</a>
         </article>
 
-        <!-- Telegram AI Bot (kept, now with GitHub link) -->
         <article class="project-card">
             <div class="project-tag">AI · Automation</div>
             <h3>Telegram AI Bot</h3>
@@ -252,66 +252,62 @@
             <a href="https://github.com/enas2004jadaa/AI-STEM-Sales-Agent" target="_blank" class="project-link">View on GitHub →</a>
         </article>
 
-        <!-- Web Development Exercises (grouped) -->
-        <article class="project-card">
-            <div class="project-tag">Web Development · Exercises</div>
-            <h3>Front-End Foundations</h3>
-            <p>
-                A series of foundational web development exercises covering HTML
-                semantics and forms, CSS layouts (Flexbox, transitions, responsive
-                design), and JavaScript (functions, DOM manipulation, events).
-            </p>
-            <ul class="project-tech">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ul>
-            <div class="project-links-group">
-                <a href="https://github.com/enas2004jadaa/Project-01---HTML" target="_blank" class="project-link">HTML →</a>
-                <a href="https://github.com/enas2004jadaa/Project-02---CSS" target="_blank" class="project-link">CSS →</a>
-                <a href="https://github.com/enas2004jadaa/Project-03---JavaScript" target="_blank" class="project-link">JS →</a>
-            </div>
-        </article>
-
     </div>
 </div>
 
                 <div id="labs-tab" class="tab-panel">
                     <div class="projects-grid">
+
                         <article class="project-card">
-                            <div class="project-tag">Network Security</div>
+                            <div class="project-tag">Linux Administration · Hardening</div>
+                            <h3>Debian Server Hardening & Monitoring</h3>
+                            <p>
+                                Configured and hardened a virtualized Debian server with SSH security controls
+                                , firewall rules, and an automated Bash monitoring script (monitoring.sh) 
+                                tracking system health and resource metrics.
+                            </p>
+                            <ul class="project-tech">
+                                <li>Debian Linux</li>
+                                <li>SSH Hardening</li>
+                                <li>Firewall</li>
+                                <li>Bash</li>
+                            </ul>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-tag">Network Security · Monitoring</div>
                             <h3>Network Traffic Analysis</h3>
                             <p>
-                                Captured and analyzed packets using Wireshark. Identified abnormal
-                                traffic patterns and analyzed network protocols to detect potential
-                                security threats.
+                                Captured and inspected packet flows to identify unusual traffic patterns,
+                                 protocol behavior, and potential indicators of compromise.
                             </p>
                             <ul class="project-tech">
                                 <li>Wireshark</li>
-                                <li>Protocol Analysis</li>
+                                <li>Packet Analysis</li>
+                                <li>TCP/IP</li>
                             </ul>
                         </article>
 
                         <article class="project-card">
-                            <div class="project-tag">Offensive Security</div>
+                            <div class="project-tag">Offensive & Defensive Security</div>
                             <h3>Network Attack Simulation</h3>
                             <p>
-                                Conducted MAC flooding, DoS, and DDoS simulations. Evaluated
-                                network behavior and proposed mitigation techniques to strengthen
-                                defenses.
+                                Simulated Layer 2/3 and availability attacks—including MAC flooding,
+                                 DoS, and DDoS scenarios—and documented practical network-level mitigations.
                             </p>
                             <ul class="project-tech">
                                 <li>Kali Linux</li>
-                                <li>Metasploit</li>
+                                <li>Attack Simulation</li>
+                                <li>Mitigation</li>
                             </ul>
                         </article>
 
                         <article class="project-card">
-                            <div class="project-tag">Reconnaissance</div>
+                            <div class="project-tag">Reconnaissance · Assessment</div>
                             <h3>Network Scanning</h3>
                             <p>
-                                Performed host discovery and port scanning using Nmap. Documented
-                                security findings and potential vulnerabilities for remediation.
+                                Mapped active hosts, open ports, and exposed services to prioritize security
+                                 findings and guide remediation steps.
                             </p>
                             <ul class="project-tech">
                                 <li>Nmap</li>
@@ -339,28 +335,28 @@
             <span class="cert-year">2026</span>
             <div class="cert-details">
                 <span class="cert-name">Programming Fundamentals</span>
-                <span class="cert-issuer">-Udacity</span>
+                <span class="cert-issuer">Udacity</span>
             </div>
         </li>
         <li>
             <span class="cert-year">2023</span>
             <div class="cert-details">
                 <span class="cert-name">Cyber Warriors Training Program</span>
-                <span class="cert-issuer">-JNCSC</span>
+                <span class="cert-issuer">JNCSC</span>
             </div>
         </li>
         <li>
             <span class="cert-year">2026</span>
             <div class="cert-details">
                 <span class="cert-name">AWS AI & ML Scholars</span>
-                <span class="cert-issuer">-Udacity</span>
+                <span class="cert-issuer">Udacity</span>
             </div>
         </li>
         <li>
             <span class="cert-year">2026</span>
             <div class="cert-details">
                 <span class="cert-name">AI Automation Engineering</span>
-                <span class="cert-issuer">-Robotna</span>
+                <span class="cert-issuer">Robotna</span>
             </div>
         </li>
     </ul>
@@ -374,8 +370,8 @@
                 42 Amman · Hands-On Technical Curriculum &amp; 5 Career Ready Sessions
             </p>
             <p>
-                Completed project-based offensive and defensive security training alongside
-                five Career Ready Sessions focused on professional security readiness:
+                Project-based offensive and defensive security training paired with five
+                 Career Ready Sessions focused on practical security readiness:
             </p>
             <ul class="training-list">
                 <li><strong>Web Application Security:</strong> SQL Injection, XSS, CSRF, Path Traversal, SSRF, XXE, and SSTI.</li>
@@ -384,8 +380,8 @@
                 <li><strong>Networking &amp; Core Foundations:</strong> IP addressing, subnetting, network communication, Linux CLI, Git, and HTML/CSS/JS.</li>
             </ul>
             <p>
-                Strengthened methodical problem-solving across practical security labs and
-                career development workshops for entry into information and network security roles.
+                Built methodical troubleshooting habits across hands-on security labs
+                 and career readiness sessions for entry into cybersecurity roles.
             </p>
         </article>
 
@@ -405,11 +401,8 @@
                 <li>SIEM deployment &amp; log analysis with Splunk</li>
             </ul>
             <p>
-                The program bridged the gap between theory and practice, giving me
-                exposure to both offensive and defensive security. It concluded with
-                a capstone project in penetration testing, where I simulated and
-                mitigated real-world attack scenarios — an experience that strengthened
-                my technical and problem-solving skills.
+                Concluded with a penetration testing capstone project focused on 
+                simulating attack scenarios and applying practical mitigations.
             </p>
         </article>
     </div>
@@ -422,7 +415,7 @@
                 <h2 class="section-title">Academic Background</h2>
                 <div class="education-card">
                     <h3>Bachelor's Degree in Information Security and Networks</h3>
-                    <p class="edu-meta">World Islamic Sciences University · 2022 – 2026</p>
+                    <p class="edu-meta">The World Islamic Sciences &amp; Education University · 2022 – 2026</p>
                 </div>
             </div>
         </section>
@@ -448,11 +441,11 @@
                     </a>
                     <a href="https://www.linkedin.com/in/enas-al-jadaa-91026a385" target="_blank" class="contact-item">
                         <span class="contact-label">LinkedIn</span>
-                        <span class="contact-value">Enas AL-jadaa</span>
+                        <span class="contact-value">Enas Al-Jadaa</span>
                     </a>
                     <a href="https://github.com/enas2004jadaa" target="_blank" class="contact-item">
                         <span class="contact-label">GitHub</span>
-                        <span class="contact-value">Enas AL-jadaa</span>
+                        <span class="contact-value">Enas Al-Jadaa</span>
                     </a>
                 </div>
             </div>
